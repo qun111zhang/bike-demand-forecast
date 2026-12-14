@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="370" viewBox="0 0 960 370" role="img">
+<title>图 2   完整模型的验证误差</title>
+<rect width="960" height="370" fill="white"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#14324B">
+<text x="32.00" y="36.00" text-anchor="start" font-size="22" fill="#14324B" font-weight="700">图 2   完整模型的验证误差</text>
+<text x="32.00" y="63.00" text-anchor="start" font-size="15" fill="#486578" font-weight="400">验证集 MAE（次）  /  横轴为训练轮次，随机种子为 42</text>
+<path d="M72 310.00h824" stroke="#D4E1E8"/>
+<text x="58.00" y="315.00" text-anchor="end" font-size="14" fill="#14324B" font-weight="400">25</text>
+<path d="M72 266.00h824" stroke="#D4E1E8"/>
+<text x="58.00" y="271.00" text-anchor="end" font-size="14" fill="#14324B" font-weight="400">30</text>
+<path d="M72 222.00h824" stroke="#D4E1E8"/>
+<text x="58.00" y="227.00" text-anchor="end" font-size="14" fill="#14324B" font-weight="400">35</text>
+<path d="M72 178.00h824" stroke="#D4E1E8"/>
+<text x="58.00" y="183.00" text-anchor="end" font-size="14" fill="#14324B" font-weight="400">40</text>
+<path d="M72 134.00h824" stroke="#D4E1E8"/>
+<text x="58.00" y="139.00" text-anchor="end" font-size="14" fill="#14324B" font-weight="400">45</text>
+<path d="M72 90.00h824" stroke="#D4E1E8"/>
+<text x="58.00" y="95.00" text-anchor="end" font-size="14" fill="#14324B" font-weight="400">50</text>
+<text x="72.00" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">1</text>
+<text x="115.37" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">2</text>
+<text x="158.74" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">3</text>
+<text x="202.11" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">4</text>
+<text x="245.47" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">5</text>
+<text x="288.84" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">6</text>
+<text x="332.21" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">7</text>
+<text x="375.58" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">8</text>
+<text x="418.95" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">9</text>
+<text x="462.32" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">10</text>
+<text x="505.68" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">11</text>
+<text x="549.05" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">12</text>
+<text x="592.42" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">13</text>
+<text x="635.79" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">14</text>
+<text x="679.16" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">15</text>
+<text x="722.53" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">16</text>
+<text x="765.89" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">17</text>
+<text x="809.26" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">18</text>
+<text x="852.63" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">19</text>
+<text x="896.00" y="337.00" text-anchor="middle" font-size="14" fill="#14324B" font-weight="400">20</text>
+<polyline points="72.00,112.98 115.37,201.42 158.74,216.05 202.11,222.43 245.47,241.38 288.84,253.02 332.21,270.40 375.58,274.64 418.95,265.95 462.32,284.50 505.68,282.20 549.05,255.66 592.42,272.66 635.79,279.75 679.16,269.69 722.53,252.51 765.89,260.72 809.26,253.94 852.63,265.36 896.00,271.51" fill="none" stroke="#006F69" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="72.00" cy="112.98" r="3" fill="#006F69"/>
+<circle cx="115.37" cy="201.42" r="3" fill="#006F69"/>
+<circle cx="158.74" cy="216.05" r="3" fill="#006F69"/>
+<circle cx="202.11" cy="222.43" r="3" fill="#006F69"/>
+<circle cx="245.47" cy="241.38" r="3" fill="#006F69"/>
+<circle cx="288.84" cy="253.02" r="3" fill="#006F69"/>
+<circle cx="332.21" cy="270.40" r="3" fill="#006F69"/>
+<circle cx="375.58" cy="274.64" r="3" fill="#006F69"/>
+<circle cx="418.95" cy="265.95" r="3" fill="#006F69"/>
+<circle cx="462.32" cy="284.50" r="3" fill="#006F69"/>
+<circle cx="505.68" cy="282.20" r="3" fill="#006F69"/>
+<circle cx="549.05" cy="255.66" r="3" fill="#006F69"/>
+<circle cx="592.42" cy="272.66" r="3" fill="#006F69"/>
+<circle cx="635.79" cy="279.75" r="3" fill="#006F69"/>
+<circle cx="679.16" cy="269.69" r="3" fill="#006F69"/>
+<circle cx="722.53" cy="252.51" r="3" fill="#006F69"/>
+<circle cx="765.89" cy="260.72" r="3" fill="#006F69"/>
+<circle cx="809.26" cy="253.94" r="3" fill="#006F69"/>
+<circle cx="852.63" cy="265.36" r="3" fill="#006F69"/>
+<circle cx="896.00" cy="271.51" r="3" fill="#006F69"/>
+<circle cx="462.32" cy="284.50" r="6" fill="#BF5625"/>
+<text x="898.00" y="39.00" text-anchor="end" font-size="16" fill="#BF5625" font-weight="700">最佳轮次 10    MAE 27.90 次</text>
+</g></svg>

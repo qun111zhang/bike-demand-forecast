@@ -1,0 +1,3 @@
+model,threshold,hours,over,under,total,max_abs_error,worst_hour,actual,predicted
+no_weather,100.0,2094,39,34,73,400.92,2012-11-21T17:00:00,374,774.92
+full,100.0,2094,33,36,69,380.75,2012-10-02T08:00:00,134,514.75
